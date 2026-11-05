@@ -50,4 +50,5 @@ Proyecto de demostración. El gimnasio, los testimonios y los datos de contacto 
 
 ## Autor
 
-**Edwin Alejandro** · Desarrollador Web Front End Junior · Granada, España
+**Edwin Alejandro** · Desarrollador Web Front End Junior · Granada, España  
+Diseño base inspirado en como "CREAR una PAGINA WEB DESDE CERO con HTML CSS y JAVASCRIP 🚀" Divcode
