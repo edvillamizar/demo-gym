@@ -2,7 +2,7 @@
 
 Landing page responsive de un gimnasio **ficticio**, creada como proyecto de práctica de desarrollo web front end.
 
-🔗 **Demo:** https://proyecto-gym.pages.dev/
+🔗 **Demo:** https://demo-gym.pages.dev/
 
 ![Captura de GYM Fitness](Images/captura.png)
 
