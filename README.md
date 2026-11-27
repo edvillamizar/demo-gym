@@ -37,8 +37,8 @@ Landing page responsive de un gimnasio **ficticio**, creada como proyecto de pr√
 ## Ejecutar en local
 
 ```bash
-git clone https://github.com/edvillamizar/proyecto-gym.git
-cd proyecto-gym
+git clone https://github.com/edvillamizar/demo-gym.git
+cd demo-gym
 # abrir index.html en el navegador
 ```
 
